@@ -1,0 +1,8 @@
+diff --git a/math_utils.py b/math_utils.py
+new file mode 100644
+index 0000000..1254c98
+--- /dev/null
++++ b/math_utils.py
+@@ -0,0 +1,2 @@
++def square(x: int) -> int:
++    return x * x
